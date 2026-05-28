@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NGINX Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding-top: 100px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            margin: auto;
+            width: 50%;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #009639; /* nginx green */
+        }
+        p {
+            font-size: 18px;
+        }
+        .status {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ NGINX is Working!</h1>
+        <p>This page is being served from your NGINX Docker container.</p>
+
+        <div class="status">
+            Status: SUCCESS
+        </div>
+
+        <p id="time"></p>
+    </div>
+
+    <script>
+        const now = new Date();
+        document.getElementById("time").innerHTML =
+            "Current time: " + now.toLocaleString();
+    </script>
+</body>
+</html>
+``
